@@ -38,10 +38,12 @@ const Home = () => {
         return match ? match[1].trim() : response.trim();
     }
 
-    // ⚠️ API Key (you said you want it inside the file)
+    // ⚠️ API Key 
+
     const ai = new GoogleGenAI({
-        apiKey: "AIzaSyDama6Y5jh-G0E-z8-womqf9gHrNMSJ1bs"
+        apiKey: import.meta.env.VITE_GEMINI_API_KEY
     });
+
 
     // ✅ Generate code
     async function getResponse() {
