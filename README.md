@@ -1,16 +1,40 @@
-# React + Vite
+🚀 AI Component Generator (GenUI)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered React application that allows users to generate modern, animated, and fully responsive UI components using natural language prompts.
+Built to help developers, designers, and learners create frontend UI faster with the power of AI.
 
-Currently, two official plugins are available:
+🌟 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🤖 AI-Powered UI Generation
+Generate UI components by simply describing them in plain text.
 
-## React Compiler
+🎨 Modern & Responsive Design
+Components are optimized for mobile, tablet, and desktop screens.
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🧩 Multiple Framework Support
+HTML + CSS
+HTML + Tailwind CSS
+HTML + Bootstrap
+HTML + CSS + JavaScript
 
-## Expanding the ESLint configuration
+🧠 Clean & Production-Ready Code
+Well-structured, readable, and easy-to-use code output.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+👨‍💻 Live Code Editor & Preview
+
+Monaco Editor (VS Code–like experience)
+
+Instant live preview of generated UI
+
+📋 Copy & Download Code
+One-click copy or download as an HTML file.
+
+🖼️ <img width="1920" height="1080" alt="Screenshot (48)" src="https://github.com/user-attachments/assets/eeae03e8-7fb9-4777-9ec7-bf79d6f81f3f" />
+
+💬 Author
+
+Built with ❤️ by Ashutosh
+If you like this project, don’t forget to ⭐ the repository!
+
+
+
